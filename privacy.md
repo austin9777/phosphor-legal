@@ -26,9 +26,12 @@ Health data is never used for advertising or shared with third parties, in line 
 
 ## New-design notifications
 
-If you allow notifications, the iPhone app occasionally downloads a small public file (`designs.json`, hosted on GitHub Pages) to see whether new designs are out, then shows a notification on your device. Nothing about you is sent with that request. GitHub's handling of the request is covered by [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+If you allow notifications, the iPhone app occasionally downloads a small public file (`designs.json`, hosted on GitHub Pages) to see whether new designs are out, then shows a notification on your device. Nothing about you is sent with that request, though like any web server GitHub may log the request's IP address. You can turn these alerts off in the app or in iOS Settings. GitHub's handling of the request is covered by [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Weather
+
+If you turn location off, you can type a city on the watch instead; it is stored only on your watch.
+
 
 Weather data is provided by Apple Weather ([data sources](https://weatherkit.apple.com/legal-attribution.html)). Apple's handling of the location sent for forecasts is covered by [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
