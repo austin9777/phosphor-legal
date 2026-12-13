@@ -24,6 +24,10 @@ Health data is never used for advertising or shared with third parties, in line 
 - No advertising or tracking SDKs.
 - No servers of our own. We never receive your data.
 
+## New-design notifications
+
+If you allow notifications, the iPhone app occasionally downloads a small public file (`designs.json`, hosted on GitHub Pages) to see whether new designs are out, then shows a notification on your device. Nothing about you is sent with that request. GitHub's handling of the request is covered by [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
 ## Weather
 
 Weather data is provided by Apple Weather ([data sources](https://weatherkit.apple.com/legal-attribution.html)). Apple's handling of the location sent for forecasts is covered by [Apple's privacy policy](https://www.apple.com/legal/privacy/).
